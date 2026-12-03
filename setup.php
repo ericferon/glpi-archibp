@@ -23,12 +23,12 @@
  along with Archibp. If not, see <http://www.gnu.org/licenses/>.
  --------------------------------------------------------------------------
  */
-define('PLUGIN_ARCHIBP_VERSION', '2.0.15');
+define('PLUGIN_ARCHIBP_VERSION', '2.0.16');
 
 // Minimal GLPI version, inclusive
-define('PLUGIN_ARCHIBP_MIN_GLPI', '11.0.0');
+define('PLUGIN_ARCHIBP_MIN_GLPI', '12.0.0');
 // Maximum GLPI version, exclusive
-define('PLUGIN_ARCHIBP_MAX_GLPI', '11.0.99');
+define('PLUGIN_ARCHIBP_MAX_GLPI', '12.0.99');
 
 // Init the hooks of the plugins -Needed
 function plugin_init_archibp() {
@@ -180,7 +180,7 @@ function hook_pre_item_update_archibp_configbp(CommonDBTM $item) {
       if ($oldfieldname != $newfieldname) {
          $query = "ALTER TABLE `glpi_plugin_archibp_tasks` CHANGE COLUMN $oldfieldname $newfieldname $fieldtype";
       } else {
-         $query = "ALTER TABLE `glpi_plugin_archibp_tasks` MODIFY $newfieldname $fieldtype";
+         $query = "ALTER TABLE `glpi_plugin_archibp_tasks` MODIFY COLUMN $newfieldname $fieldtype";
       }
       if($item->input['plugin_archibp_configbpdatatypes_id'] == 6) {// if dropdown, add key
          $query .= ", ADD KEY IF NOT EXISTS $newfieldname ($newfieldname)";

@@ -30,9 +30,9 @@ if (!defined('GLPI_ROOT')) {
 
 class PluginArchibpTask extends CommonTreeDropdown {
 
-   public $dohistory=true;
-   static $rightname = "plugin_archibp";
-   protected $usenotepad         = true;
+   public bool $dohistory=true;
+   static string $rightname = "plugin_archibp";
+   protected bool $usenotepad         = true;
    
    static $types = ['Group', 
 //					'PluginArchidataDataelement',

@@ -22,6 +22,11 @@
             </authors>
             <versions>
 				<version>
+					<num>2.0.16</num>
+					<compatibility>~12.0.0</compatibility>
+					<download_url>https://github.com/ericferon/glpi-archibp/releases/download/v2.0.16/archibp-v2.0.16.tar.gz</download_url>
+				</version>
+				<version>
 					<num>2.0.15</num>
 					<compatibility>~11.0.0</compatibility>
 					<download_url>https://github.com/ericferon/glpi-archibp/releases/download/v2.0.15/archibp-v2.0.15.tar.gz</download_url>

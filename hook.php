@@ -31,7 +31,7 @@ function plugin_archibp_install() {
 
    if (!$DB->TableExists("glpi_plugin_archibp_tasks")) {
 
-		$DB->runFile(Plugin::getPhpDir("archibp")."/sql/empty-2.0.2.sql");
+		$DB->runFile(Plugin::getPhpDir("archibp")."/sql/empty-2.0.3.sql");
 	}
    else 
    {
@@ -50,6 +50,7 @@ function plugin_archibp_install() {
       if ($DB->numrows($DB->doQuery("SELECT * from glpi_plugin_archibp_configbphaligns where id = '7'")) == 0) {
          $DB->runFile(Plugin::getPhpDir("archibp")."/sql/update-2.0.2.sql");
       }
+      $DB->runFile(Plugin::getPhpDir("archibp")."/sql/update-2.0.3.sql");
    }
    // regenerate configbpured fields
    if ($DB->TableExists("glpi_plugin_archibp_configbplinks") && $DB->TableExists("glpi_plugin_archibp_configbps")) {

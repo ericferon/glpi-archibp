@@ -25,7 +25,7 @@
  */
  
 class PluginArchibpMenu extends CommonGLPI {
-   static $rightname = 'plugin_archibp';
+   static string $rightname = 'plugin_archibp';
 
    static function getMenuName() {
       return _n('Business Process', 'Business Processes', 2, 'archibp');

@@ -30,8 +30,8 @@ if (!defined('GLPI_ROOT')) {
 
 class PluginArchibpConfigbpDatatype extends CommonDropdown {
 
-   static $rightname = "plugin_archibp_configuration";
-   var $can_be_translated  = true;
+   static string $rightname = "plugin_archibp_configuration";
+    var bool $can_be_translated  = true;
    
    static function getTypeName($nb=0) {
 
